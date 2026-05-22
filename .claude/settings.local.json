@@ -42,7 +42,8 @@
       "PowerShell($sim = Invoke-WebRequest -Uri \"http://localhost:3000/simulator\" -UseBasicParsing; Write-Host \"Simulator HTTP $\\($sim.StatusCode\\)\"; $results = Invoke-WebRequest -Uri \"http://localhost:3000/results\" -UseBasicParsing; Write-Host \"Results HTTP $\\($results.StatusCode\\)\")",
       "PowerShell($sections = @\\('## Overview','## Tech Stack','## Getting Started','## Running with Docker','## Project Structure','## Eligibility Logic','## Mock API Layer','## Security','## Key Decisions','## What I Would Add With More Time','## Running Tests'\\); $content = Get-Content README.md -Raw; $sections | ForEach-Object { $found = $content -match [regex]::Escape\\($_\\); \"$_ — $\\(if \\($found\\) {'FOUND'} else {'MISSING'}\\)\" })",
       "PowerShell(npm test *)",
-      "PowerShell(git add *)"
+      "PowerShell(git add *)",
+      "PowerShell(git push *)"
     ]
   }
 }

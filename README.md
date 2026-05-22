@@ -16,7 +16,7 @@ take-home assessment.
 | Technology | Purpose |
 |---|---|
 | Next.js 14 (App Router) | File-based routing, SSR, easy to Dockerise |
-| JavaScript (ES6+) | As specified — no TypeScript |
+| JavaScript (ES6+) | As specified |
 | Tailwind CSS | Utility-first styling, responsive layouts |
 | Framer Motion | Page transitions, step animations, slider physics |
 | Recharts | Income vs expenses vs repayment bar chart |
