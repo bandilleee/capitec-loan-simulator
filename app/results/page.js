@@ -15,7 +15,7 @@ import { ActionButtons } from '@/components/results/ActionButtons'
 import { formatCurrency, formatPercent } from '@/lib/formatters'
 import { CountUp } from '@/components/ui/CountUp'
 
-// ── Icons ───────────────────────────────────────────────────────────────────
+// ── Icons ──
 
 function ApexLogo() {
   return (
@@ -42,7 +42,7 @@ function ArrowLeftIcon() {
   )
 }
 
-// ── Animation variants ──────────────────────────────────────────────────────
+// ── Animation variants ──
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
@@ -53,7 +53,7 @@ const fadeUp = {
   }),
 }
 
-// ── Micro-components ────────────────────────────────────────────────────────
+// ── Micro-components ──
 
 function SectionLabel({ children }) {
   return (
@@ -72,7 +72,7 @@ function SummaryRow({ label, value, last = false }) {
   )
 }
 
-// ── Page ────────────────────────────────────────────────────────────────────
+// ── Page ──
 
 export default function ResultsPage() {
   const { result, formData, resetSimulator } = useSimulator()
@@ -165,7 +165,7 @@ export default function ResultsPage() {
   )
 }
 
-// ── Approved layout ──────────────────────────────────────────────────────────
+// Approved layout 
 
 function ApprovedLayout({
   formData,
@@ -260,7 +260,7 @@ function ApprovedLayout({
   )
 }
 
-// ── Rejected layout ──────────────────────────────────────────────────────────
+// Rejected layout 
 
 function RejectedLayout({ formData, recommendedLoan, decisionReason }) {
   const summaryRows = [

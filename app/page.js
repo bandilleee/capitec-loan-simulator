@@ -5,7 +5,7 @@ import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion'
 import { useState, useEffect, useRef } from 'react'
 import { Button } from '@/components/ui/Button'
 
-// ── Data ───────────────────────────────────────────────────────────────────
+// ── Data ──
 
 const steps = [
   {
@@ -30,7 +30,7 @@ const steps = [
 
 const trustIndicators = ['No credit check', 'Results in 2 minutes', 'NCA compliant']
 
-// ── Icons ──────────────────────────────────────────────────────────────────
+// ── Icons ──
 
 function UserIcon({ size = 18 }) {
   return (
@@ -116,7 +116,7 @@ function SunburstIcon() {
   )
 }
 
-// ── Brand ──────────────────────────────────────────────────────────────────
+// ── Brand ──
 
 function Brand({ compact = false }) {
   return (
@@ -131,7 +131,7 @@ function Brand({ compact = false }) {
   )
 }
 
-// ── Dynamic Island Navbar ──────────────────────────────────────────────────
+// ── Dynamic Island Navbar ──
 
 function DynamicIslandNav({ onGetStarted, onSignIn }) {
   const [scrolled, setScrolled] = useState(false)
@@ -257,7 +257,7 @@ function DynamicIslandNav({ onGetStarted, onSignIn }) {
   )
 }
 
-// ── Step Card ──────────────────────────────────────────────────────────────
+// ── Step Card ──
 
 function StepCard({ step, index }) {
   return (
@@ -283,7 +283,7 @@ function StepCard({ step, index }) {
   )
 }
 
-// ── Main Page ──────────────────────────────────────────────────────────────
+// ── Main Page ──
 
 export default function HomePage() {
   const router = useRouter()
@@ -444,7 +444,7 @@ export default function HomePage() {
               onClick={goToSimulator}
               className="text-xs font-medium text-gray-500 hover:text-gray-900 transition-colors cursor-pointer"
             >
-              Check eligibility →
+              Check eligibility
             </button>
           </div>
         </div>
